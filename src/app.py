@@ -1,4 +1,5 @@
-RATE = 3
+
+MIN_TOTAL = 1RATE = 3
 
 
 def total(amount):
